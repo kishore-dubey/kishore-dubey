@@ -5,7 +5,7 @@
 ### **Lead Backend Engineer & Solution Architect | Digital Banking & Fintech**
 📍 **Abu Dhabi, UAE** | 💼 **16+ Years Experience** | 🚀 **Distributed Systems & Low-Latency Engines**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/kishore-dubey)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kishoredubeysg@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Abu_Dhabi%2C_UAE-00732F?style=for-the-badge&logo=google-maps&logoColor=white)](#)
 
